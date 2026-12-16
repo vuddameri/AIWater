@@ -1,0 +1,7 @@
+parameter,codes,wells_1plus,wells_10plus
+Total alkalinity,"00410,00431,39086,39087",56185,1131
+Field alkalinity,"00431,39086,39087",10228,59
+Dissolved field alkalinity,"39086,39087",10215,59
+Direct bicarbonate,"00450,00453",203,0
+Calculated bicarbonate,00440,56325,1062
+Alkalinity or direct bicarbonate,"00410,00431,39086,39087,00450,00453",56186,1131
