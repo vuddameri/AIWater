@@ -1,0 +1,24 @@
+﻿category,parameter,codes,wells_1plus,wells_10plus,percent_10plus
+Bulk parameters,EC (field),94,48417,1072,2.2141
+Bulk parameters,pH (field),400,48659,1146,2.3552
+Bulk parameters,Temperature*,"00010,00011",30921,436,1.41
+Bulk parameters,Total alkalinity,"00410,00431,39086,39087",56185,1131,2.013
+Dissolved major ions,Calcium,915,11818,220,1.8616
+Dissolved major ions,Magnesium,925,11817,220,1.8617
+Dissolved major ions,Sodium,930,11728,218,1.8588
+Dissolved major ions,Chloride,941,11908,220,1.8475
+Dissolved major ions,Potassium,935,11721,216,1.8428
+Dissolved major ions,Sulfate,946,11730,216,1.8414
+Dissolved priority metals,Antimony,1095,9034,72,0.797
+Dissolved priority metals,Arsenic,1000,11598,244,2.1038
+Dissolved priority metals,Beryllium,1010,9085,72,0.7925
+Dissolved priority metals,Cadmium,1025,10678,85,0.796
+Dissolved priority metals,Chromium,1030,10433,175,1.6774
+Dissolved priority metals,Copper,1040,11141,183,1.6426
+Dissolved priority metals,Lead,1049,11072,183,1.6528
+Dissolved priority metals,Mercury,71890,7250,132,1.8207
+Dissolved priority metals,Nickel,1065,6657,1,0.015
+Dissolved priority metals,Selenium,1145,11310,182,1.6092
+Dissolved priority metals,Silver,1075,7060,41,0.5807
+Dissolved priority metals,Thallium,1057,8874,72,0.8114
+Dissolved priority metals,Zinc,1090,11305,183,1.6188
